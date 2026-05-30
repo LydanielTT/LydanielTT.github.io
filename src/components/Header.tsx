@@ -22,6 +22,7 @@ export const Header = ({ sectionRef, onToggleLocale }: Props) => {
   const titleLine1 = intl.formatMessage({ id: 'header.title.line1' });
   const titleLine2 = intl.formatMessage({ id: 'header.title.line2' });
   const availabilityId = data.available ? 'header.available.true' : 'header.available.false';
+  const themeToggleLabel = intl.formatMessage({ id: 'header.theme.toggle' });
 
   return (
     <>
@@ -31,22 +32,23 @@ export const Header = ({ sectionRef, onToggleLocale }: Props) => {
         </h2>
         <div className="cv-header-controls">
           <LocaleToggle onToggle={onToggleLocale} />
-          ☀️
+          <span aria-hidden="true">☀️</span>
           <Toggle
             checked={on}
+            ariaLabel={themeToggleLabel}
             onChange={(checked) => {
               setOn(checked);
               toggle();
             }}
           />
-          🌙
+          <span aria-hidden="true">🌙</span>
         </div>
       </div>
       <div className="hero">
         <svg className="button-icon" role="presentation" aria-hidden="true">
           <use href="/icons.svg#javascript-icon"></use>
         </svg>
-        /
+        <span aria-hidden="true">/</span>
         <svg className="button-icon" role="presentation" aria-hidden="true">
           <use href="/icons.svg#terminal-icon"></use>
         </svg>
@@ -58,15 +60,16 @@ export const Header = ({ sectionRef, onToggleLocale }: Props) => {
           </h1>
           <div className="cv-header-controls">
             <LocaleToggle onToggle={onToggleLocale} />
-            ☀️
+            <span aria-hidden="true">☀️</span>
             <Toggle
               checked={on}
+              ariaLabel={themeToggleLabel}
               onChange={(checked) => {
                 setOn(checked);
                 toggle();
               }}
             />
-            🌙
+            <span aria-hidden="true">🌙</span>
           </div>
         </div>
         <div className="cv-header-title">

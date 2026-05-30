@@ -3,6 +3,7 @@
   "header.title.line2": "React / NodeJS",
   "header.available.true": "Disponible pour de nouvelles missions",
   "header.available.false": "En mission",
+  "header.theme.toggle": "Basculer le mode sombre",
   "section.experience": "Expériences Professionnelles",
   "section.skills": "Compétences",
   "section.languages": "Langues",

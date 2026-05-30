@@ -3,6 +3,7 @@
   "header.title.line2": "React / NodeJS",
   "header.available.true": "Available for new projects",
   "header.available.false": "Currently on mission",
+  "header.theme.toggle": "Toggle dark mode",
   "section.experience": "Work Experience",
   "section.skills": "Expertise Skills",
   "section.languages": "Languages",
